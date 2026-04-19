@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رؤية المملكة 2030</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #f4f9f4;
+            color: #333;
+        }
+        header {
+            background-color: #006C35;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+            border-radius: 8px;
+        }
+        .content {
+            background: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #006C35;
+            border-bottom: 2px solid #006C35;
+            padding-bottom: 5px;
+        }
+        ul {
+            list-style-type: square;
+        }
+        li {
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>رؤية المملكة 2030</h1>
+    </header>
+
+    <div class="content">
+        <h2>نبذة عن الرؤية</h2>
+        <p>
+            رؤية 2030 هي خطة طموحة أطلقها صاحب السمو الملكي الأمير محمد بن سلمان، تهدف إلى تنويع اقتصاد المملكة العربية السعودية، وتحويلها إلى قوة استثمارية عالمية، وبناء مجتمع حيوي ينعم بحياة عامرة وصحية.
+        </p>
+
+        <h2>أسماء فريق العمل</h2>
+        <ul>
+            <li>سُلاف الغامدي</li>
+            <li>ديما التميمي</li>
+            <li>جمانه السبيعي</li>
+            <li>فاطمه الدوسري</li>
+            <li>اميره الجباري</li>
+            <li>اريام العيسى</li>
+            <li>ريماس ال خالد</li>
+            <li>جنى الذياب</li>
+            <li>روان الدوسري</li>
+            <li>داليا الرسيني</li>
+            <li>نوره فهد الدوخي</li>
+            <li>سديم القحطاني</li>
+            <li>ندى مشول</li>
+            <li>ريما العصيمي</li>
+        </ul>
+    </div>
+
+</body>
+</html>
